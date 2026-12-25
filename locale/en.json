@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CAD verification gate",
+    "description": "Read-only companion to dsh-cad: diffs measured geometry against a spec table (declared shape vs actual, volume, extents, hole diameter, signed deviation), checks assembly relations (contact, stack, align, coaxial), audits the modeling op log, and runs exact interference in an isolated worker. Returns pass/warn/fail; never edits a document.",
+    "detail": "docs/DETAIL.md"
+  }
+}

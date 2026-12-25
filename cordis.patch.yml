@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-cad-gate
+      name: 'dsh-cad-gate'
+      config: {}

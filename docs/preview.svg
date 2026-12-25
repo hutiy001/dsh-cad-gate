@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="dsh-cad-gate preview">
+  <rect width="640" height="300" fill="#101820"/>
+  <circle cx="150" cy="150" r="78" fill="none" stroke="#4a9bd1" stroke-width="12"/>
+  <circle cx="150" cy="150" r="22" fill="#4a9bd1"/>
+  <path d="M262 62 L318 62 L318 118" fill="none" stroke="#d99a1f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 118 L246 190" fill="none" stroke="#d99a1f" stroke-width="12" stroke-linecap="round"/>
+  <rect x="360" y="82" width="230" height="42" rx="8" fill="none" stroke="#3d4d5c" stroke-width="3"/>
+  <rect x="360" y="140" width="230" height="42" rx="8" fill="none" stroke="#3d4d5c" stroke-width="3"/>
+  <rect x="360" y="198" width="230" height="42" rx="8" fill="#1c2b38"/>
+  <path d="M376 161 l9 10 l18 -20" fill="none" stroke="#57c07d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M376 219 l9 10 l18 -20" fill="none" stroke="#57c07d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M372 103 h26 M372 103 l7 -5 M372 103 l7 5" fill="none" stroke="#d95c5c" stroke-width="4" stroke-linecap="round"/>
+</svg>

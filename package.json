@@ -1,0 +1,41 @@
+{
+  "name": "dsh-cad-gate",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "给 dsh-cad 配的只读校验闸门：规格表驱动的逐件实测比对、装配关系判定、op log 意图审计、BRep 精确干涉；输出 pass/warn/fail 三态，不修改任何文档。",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib",
+    "bin",
+    "locale",
+    "docs",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "displayName": "CAD Gate",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.1.0-rc.7"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1"
+  },
+  "keywords": ["dsh", "dsh-plugin", "cad", "dsh-cad", "verification", "geometry"]
+}
