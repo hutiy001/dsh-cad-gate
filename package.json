@@ -1,6 +1,6 @@
 {
   "name": "dsh-cad-gate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "给 dsh-cad 配的只读校验闸门：规格表驱动的逐件实测比对、装配关系判定、op log 意图审计、BRep 精确干涉；输出 pass/warn/fail 三态，不修改任何文档。",
   "license": "MIT",
